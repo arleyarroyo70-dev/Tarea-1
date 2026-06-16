@@ -1,0 +1,10 @@
+Pienso que el uso responsable de la información en internet es muy importante porque nos ayuda a compartir contenido verdadero y confiable.
+Antes de publicar algo, debemos verificar que sea correcto para evitar desinformar a otras personas.
+La participación ciudadana también depende de que usemos la información de manera responsable.
+Así podemos opinar y aportar ideas que beneficien a la comunidad.
+Por otro lado, herramientas como Git ayudan a organizar el trabajo en equipo.
+Con Git, varias personas pueden colaborar en un mismo proyecto de forma ordenada.
+Cada cambio queda registrado y es más fácil corregir errores.
+Esto fomenta la responsabilidad y el compromiso de cada integrante.
+Tanto en internet como en los proyectos técnicos es importante trabajar con respeto y honestidad.
+Por eso, considero que estos temas están relacionados porque promueven la colaboración y el buen uso de la tecnología.
